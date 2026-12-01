@@ -28,7 +28,7 @@
 ### The Music & The Workstation
 
 > **"I build my own instruments, write my own DSP kernels, and produce my own music."**  
-> Every track across my 15 studio albums was produced using self-built modular synthesis patches, custom DSP algorithms, and **[Infinite](https://github.com/n1m21n/Infinite)** — the open-source audiovisual DAW I built from scratch to combine modular sound synthesis and real-time visual generation on a single canvas.
+> I am Naman (n1m21n, Naman Soni). I make **[music](https://naman.infinitedevices.org/music/)** and **[visual art](https://naman.infinitedevices.org/art/)**, and I build **[Infinite](https://github.com/n1m21n/Infinite)**, an open-source audiovisual DAW that puts sound synthesis and real-time visuals on one canvas.
 
 ---
 
@@ -294,7 +294,7 @@ flowchart LR
 - **Spotify**: [Naman on Spotify](https://open.spotify.com/artist/3gugf7oQFbrPsTpNT8EsBO)
 - **Apple Music**: [Naman on Apple Music](https://music.apple.com/in/artist/naman/1705841663)
 - **Bandcamp**: [n1m21n.bandcamp.com](https://n1m21n.bandcamp.com/)
-- **Discord Community**: [Join the Infinite Server](https://discord.gg/wpKdexvhn)
+- **Discord Community**: [Join the Infinite Server](https://discord.gg/GMeQTyJqkH)
 - **Twitter / X**: [@n1m21n](https://x.com/n1m21n)
 - **Instagram**: [@n1m21n](https://instagram.com/n1m21n)
 - **Email**: namansoniiii21@gmail.com
